@@ -116,7 +116,6 @@ Slovo „**svědomitě**" je důležité — zakládá **objektivní standard p�
 - **§ 116—123** — kárná odpovědnost za porušení důstojnosti (sankce — pokuta, odvolání).
 - **§ 31** — mlčenlivost (jeden z konkrétních projevů důstojnosti).
 - **§ 3** — neslučitelnost s jinou výdělečnou činností (institutionální záruka nezávislosti).
-- Klíčová kárná judikatura: 11 Kss 1/2014 (NSS) — exekutor opakovaně porušil nezávislost při jednání s velkým oprávněným.
 
 ### Praktické dopady
 

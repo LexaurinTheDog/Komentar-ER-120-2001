@@ -183,7 +183,7 @@ Důvod: Komora má vlastní zájem na kvalitě dorostu, ne na profitu z pokut za
 - *Komentované ustanovení:* § 116 odst. 1–5 — kárný delikt vs. závažný kárný delikt; přenesená odpovědnost exekutora za zaměstnance.
 - *Související ustanovení téhož zákona:* § 13 odst. 1 (povinnost řídit úřad s odbornou péčí — základ exkulpace); § 32 (objektivní odpovědnost za škodu — paralela); § 116 odst. 6 a 9 (katalog sankcí); § 117 (kdo podá žalobu); § 121 (řízení proti exekutorovi u NSS).
 - *Související předpisy:* zákon č. 7/2002 Sb. (procesní rámec u exekutorů); o. s. ř. § 322 (věci vyloučené z výkonu — vada soupisu).
-- *Judikatura:* NSS 14 Kse 7/2012 — exekutor vykonává funkcionálně státní moc, jeho kárná odpovědnost se blíží odpovědnosti soudce a závažnost je třeba poměřovat všemi okolnostmi případu; kárná praxe NSS k excesivním mobilním prohlídkám (sp. zn. 11 Kss — excesivní prohlídka u důchodce, pokuta + napomenutí).
+- *Judikatura:* NSS 14 Kse 7/2012 — exekutor vykonává funkcionálně státní moc, jeho kárná odpovědnost se blíží odpovědnosti soudce a závažnost je třeba poměřovat všemi okolnostmi případu; kárná praxe NSS k excesivním mobilním prohlídkám (sp. zn. 15 Kse 9/2012 — excesy při mobiliárních exekucích, pokuta 2 mil. Kč).
 
 **4. Subsumpce.** Jednání Z. (vadný soupis + zastrašování) naplňuje znak „porušení povinností" i „narušení důstojnosti / ohrožení důvěry"; podle odst. 4 se přičítá exekutorovi jako jeho kárný delikt. Při intenzitě zásahu vůči zranitelné osobě hrozí kvalifikace jako závažný delikt (odst. 5). Sporné je naplnění exkulpace: pokud exekutor doloží směrnice, proškolení a kontrolní mechanismy (§ 13 odst. 1), může odpovědnost odpadnout; chybí-li jakákoli kontrola, exkulpace selže.
 
@@ -615,15 +615,13 @@ Smysl: anti-duplikace + transparentnost ve sledování kárné agendy.
 
 ### Praktické dopady
 
-**Klíčová judikatura NSS — kárný senát exekutorů** (sp. zn. **11 Kss** a **14 Kss**):
+**Klíčová judikatura NSS — kárný senát exekutorů** (rejstřík **Kse**):
 
 | Spis. zn. | Stručně |
 |---|---|
-| **11 Kss 1/2018** | Excesivní mobilní prohlídka u důchodce — pokuta + napomenutí |
-| **11 Kss 2/2019** | Porušení mlčenlivosti při komunikaci s médii — pokuta 100 tis. Kč |
-| **11 Kss 3/2020** | Systematické preferování oprávněného + smluvní bonus jako podjatost — pokuta 1 mil. Kč |
-| **14 Kss 1/2021** | Vyvedení vymožených prostředků z účtu na vlastní účet — **odvolání** |
-| **11 Kss 5/2022** | Falšování doručenky — pokuta 500 tis. Kč + veřejné napomenutí |
+| **15 Kse 9/2012** | Excesy při mobiliárních exekucích (nátlak na třetí osoby, soupisy v bytech, kde povinný nebydlel) — pokuta 2 mil. Kč |
+| **14 Kse 1/2021** | Vyvedení vymožených prostředků z účtu na vlastní účet — **odvolání** |
+| **14 Kse 1/2013** | Elektronické šablony osobních doručenek s nepravdivou konverzní doložkou — pokuta 80 tis. Kč |
 
 ### F. Kazuistika
 
@@ -635,7 +633,7 @@ Smysl: anti-duplikace + transparentnost ve sledování kárné agendy.
 - *Komentované ustanovení:* § 121 — subsidiární použití zákona č. 7/2002 Sb. na kárné řízení proti exekutorovi; výkon sankce zajišťuje ministerstvo (odst. 2); náhrady přísedícímu exekutorovi hradí Komora (odst. 3–4).
 - *Související ustanovení téhož zákona:* § 116 (delikty a sankce, vč. odvolání); § 117 (žaloba a dohoda o vině); § 122 (pozastavení výkonu úřadu); § 15 (zánik úřadu).
 - *Související předpisy:* zákon č. 7/2002 Sb. (§ 4 — kárný senát NSS; § 21 — odvolání; ústní jednání); SŘS (přezkum souvisejících správních rozhodnutí).
-- *Judikatura:* ÚS Pl. ÚS 38/09 (kárné řízení s exekutory vede zvláštní senát NSS, což garantuje nezávislost a nestrannost); kárná praxe NSS (sp. zn. 14 Kss — vyvedení prostředků → odvolání).
+- *Judikatura:* ÚS Pl. ÚS 38/09 (kárné řízení s exekutory vede zvláštní senát NSS, což garantuje nezávislost a nestrannost); kárná praxe NSS (sp. zn. 14 Kse 1/2021 — vyvedení prostředků → odvolání).
 
 **4. Subsumpce.** Řízení proti exekutorovi se vede podle zákona č. 7/2002 Sb. před šestičlenným kárným senátem NSS (3 soudci NSS + soudce KS + exekutor + advokát), předsedá soudce NSS. Ústní jednání je povinné. Vyvedení svěřených prostředků naplňuje závažný kárný delikt s nejtvrdší sankcí — odvolání z úřadu (§ 116 odst. 9). Exekutor má proti rozhodnutí odvolání podle § 21 zákona č. 7/2002 Sb. (lhůta 15 dnů).
 

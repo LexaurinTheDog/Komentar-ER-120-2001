@@ -158,7 +158,7 @@ EŘ patří mezi **nejčastěji novelizované české zákony** (více než 80 n
 - **Část šestá OSŘ (§ 251—338zh)** — soudní výkon rozhodnutí, na který EŘ ve velké míře odkazuje.
 - **§ 109—120 IZ** — vztah exekuce a insolvenčního řízení.
 - **Vyhláška č. 330/2001 Sb.** — odměna a paušál exekutora.
-- **Stanoviska kárného senátu NSS** sp. zn. 11 Kss a 14 Kss — klíčová kárná judikatura.
+- **Rozhodnutí kárných senátů NSS** ve věcech exekutorů (rejstřík Kse) — klíčová kárná judikatura.
 
 ---
 

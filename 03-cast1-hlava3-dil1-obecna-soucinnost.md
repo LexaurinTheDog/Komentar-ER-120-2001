@@ -163,7 +163,7 @@ Paragraf 29 přepisuje obecné pravidlo § 14 OSŘ (vyloučení soudce) do prost
   - exekutor v minulosti vedl exekuci proti spřízněné osobě s odlišným přístupem,
   - exekutor je v dlouhodobém obchodním vztahu s oprávněným (např. velká banka, která mu posílá tisíce kauz),
   - exekutor veřejně komentoval kauzu v médiích.
-- **Kárná judikatura NSS** (sp. zn. 11 Kss): systematické přijímání nepřiměřených „prémií" od oprávněného může být důvodem podjatosti i kárným deliktem.
+- **Prémie od oprávněného**: systematické přijímání nepřiměřených „prémií" od oprávněného může být důvodem podjatosti i kárným deliktem.
 
 ### F. Kazuistika
 
@@ -175,7 +175,7 @@ Paragraf 29 přepisuje obecné pravidlo § 14 OSŘ (vyloučení soudce) do prost
 - *Komentované ustanovení:* § 29 odst. 1 (generální klauzule — poměr k věci/účastníkům/zástupcům), odst. 2 (postup v řízení není důvodem), odst. 5 (8denní lhůta), odst. 6 (náležitosti námitky), odst. 8 a 10 (rozhoduje exekuční soud, bez opravného prostředku).
 - *Související ustanovení téhož zákona:* § 44 (vyrozumění — počátek lhůty), § 45 (exekuční soud), § 35b (změna exekutora po vyloučení), § 55c (návrh na zastavení — odlišný nástroj).
 - *Související předpisy:* § 14 OSŘ (vyloučení soudce — analogický model).
-- *Judikatura:* nález ÚS I.ÚS 2928/09 — principy spravedlivého procesu, žádná strana nesmí mít podstatnou výhodu; kárná judikatura NSS (řada sp. zn. 11 Kss) — systematické nepřiměřené prémie od oprávněného mohou založit podjatost.
+- *Judikatura:* nález ÚS I.ÚS 2928/09 — principy spravedlivého procesu, žádná strana nesmí mít podstatnou výhodu.
 
 **4. Subsumpce.** Majetkové propojení E s osobou jednatele O je „poměrem k účastníkovi", který objektivně zakládá pochybnost o nepodjatosti (odst. 1) — znak splněn. Námitka byla uplatněna do 8 dnů od doručení vyrozumění (odst. 5) — splněno. Námitka obsahuje označení exekutora, okolnosti i důkaz (výpis z OR) — náležitosti dle odst. 6 splněny. Nejde o námitku proti postupu v řízení (odst. 2 se neuplatní).
 
@@ -348,7 +348,7 @@ I po skončení pracovního/funkčního poměru.
 
 ### Praktické dopady
 
-- **Komunikace s rodinou povinného**: exekutor nesmí poskytovat informace o exekuci manželu/sourozenci/rodiči, není-li sám účastníkem řízení. Typický kárný delikt (NSS sp. zn. 11 Kss 2/2019).
+- **Komunikace s rodinou povinného**: exekutor nesmí poskytovat informace o exekuci manželu/sourozenci/rodiči, není-li sám účastníkem řízení. Typický kárný delikt.
 - **Mediální poskytování informací**: zakázáno bez souhlasu Komory nebo účastníka.
 - **Korespondence s úřady**: pokud úřad žádá údaje o exekuci, exekutor zkoumá zákonný podklad. Standardní výjimka pro státní dohled, AML, daně — bez problémů. Nestandardní žádost (např. obecní úřad) — exekutor je oprávněn (a povinen) odmítnout.
 - **AML reporting**: exekutoři jsou ze zákona povinnou osobou (zejména kvůli úschovám > 100 tis. Kč). Hlášení FAÚ (Finanční analytický úřad) o podezřelých transakcích **NENÍ porušením mlčenlivosti** (odst. 7).
@@ -363,7 +363,6 @@ I po skončení pracovního/funkčního poměru.
 - *Komentované ustanovení:* § 31 odst. 1 (mlčenlivost o všech skutečnostech zjištěných při činnosti), odst. 3 (skutečnosti dotýkající se oprávněných zájmů účastníků; zproštění souhlasem účastníka), odst. 9 (rozšíření na zaměstnance), odst. 10 (kárná odpovědnost + náhrada újmy).
 - *Související ustanovení téhož zákona:* § 12 (slib zahrnuje mlčenlivost), § 32 (odpovědnost za škodu — i za zaměstnance), § 116 odst. 2 písm. a) (kárný delikt).
 - *Související předpisy:* zákon č. 110/2019 Sb. / GDPR (exekutor jako správce osobních údajů), § 180 TZ (neoprávněné nakládání s osobními údaji).
-- *Judikatura:* kárná judikatura NSS (řada sp. zn. 11 Kss) k poskytování informací o exekuci osobám mimo okruh účastníků jako kárnému deliktu.
 
 **4. Subsumpce.** Údaje o účtech, příjmech a dluhu P jsou „skutečnosti zjištěné při činnosti" (odst. 1) a „dotýkají se oprávněných zájmů účastníka" (odst. 3). B není účastníkem, P nedal souhlas se sdělením, neuplatní se žádná zákonná výjimka (soud, dohled, kárné, AML, TČ). Mlčenlivost se vztahuje i na zaměstnankyni Z (odst. 9). Znaky porušení jsou naplněny.
 
