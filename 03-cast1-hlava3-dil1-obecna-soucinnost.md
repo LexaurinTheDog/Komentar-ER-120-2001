@@ -163,7 +163,7 @@ Paragraf 29 přepisuje obecné pravidlo § 14 OSŘ (vyloučení soudce) do prost
   - exekutor v minulosti vedl exekuci proti spřízněné osobě s odlišným přístupem,
   - exekutor je v dlouhodobém obchodním vztahu s oprávněným (např. velká banka, která mu posílá tisíce kauz),
   - exekutor veřejně komentoval kauzu v médiích.
-- **Prémie od oprávněného**: systematické přijímání nepřiměřených „prémií" od oprávněného může být důvodem podjatosti i kárným deliktem.
+- **Prémie od oprávněného**: lze dovodit, že systematické přijímání nepřiměřených „prémií" od oprávněného by mohlo zakládat pochybnost o nepodjatosti podle odst. 1 a zároveň ohrožovat důvěru v nestranný výkon exekuční činnosti ve smyslu § 116 odst. 2 písm. b) (kárný delikt); publikovaná judikatura k této konstelaci nebyla dohledána.
 
 ### F. Kazuistika
 
